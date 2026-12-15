@@ -25,4 +25,4 @@ Exploratory data analysis of **15,000 Swiggy orders** across 10 cities, 40 resta
 Delivery speed is the strongest lever on customer satisfaction. Swiggy should shorten long-distance and evening deliveries, reduce cancellations, and build repeat customers rather than rely on blanket discounts.
 
 ## Akshay
-Aspiring Data Analyst | [LinkedIn]](https://www.linkedin.com/in/akshay-nag-)]
+Aspiring Data Analyst |[LinkedIn](https://www.linkedin.com/in/akshay-nag-459298300/)
